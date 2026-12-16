@@ -1,0 +1,8 @@
+{
+  "appId": "com.aljoud.aluminium",
+  "appName": "ألمنيوم الجود",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
