@@ -1,0 +1,12 @@
+{
+  "name": "ألمنيوم الجود",
+  "short_name": "ألمنيوم الجود",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f3",
+  "theme_color": "#142d2a",
+  "description": "إدارة محل تفصيل وتصنيع الألمنيوم",
+  "icons": []
+}
